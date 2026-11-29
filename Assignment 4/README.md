@@ -1,5 +1,5 @@
 
-# WEEK 7 – Self-Attention Using Softmax
+# Assignment 4 – Self-Attention Using Softmax
 
 ## 1. Aim
 To implement the Self-Attention mechanism using Query and Key vectors, dot product similarity, and the Softmax function.
